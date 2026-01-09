@@ -5,19 +5,48 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Manasa Veena Bollam | Senior Software Engineer</title>
 
+    <meta name="description" content="Portfolio of Manasa Veena Bollam - Senior Software Engineer specializing in Angular, .NET, Python, and UI/UX Design.">
+    <meta property="og:title" content="Manasa Veena Bollam | Developer & Designer">
+    <meta property="og:image" content="assets/Headshot-ManasaVeenaBollam.png">
+
+    <link rel="icon" href="favicon.ico">
+
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 
     <style>
         :root {
+            /* Light Mode (Lavender/Pink Theme) */
             --primary: #4F46E5; /* Indigo */
-            --secondary: #0F172A; /* Slate 900 */
+            --secondary: #0F172A; /* Slate */
             --accent: #db2777; /* Pink */
-            --glass-bg: rgba(255, 255, 255, 0.6); /* Slightly more transparent to show the pink */
-            --glass-border: rgba(255, 255, 255, 0.8);
+            --bg-color: #fdf2f8;
             --text-main: #1e293b;
             --text-light: #475569;
+            --glass-bg: rgba(255, 255, 255, 0.6);
+            --glass-border: rgba(255, 255, 255, 0.8);
+            --card-bg: rgba(255, 255, 255, 0.8);
+            --nav-bg: rgba(255, 255, 255, 0.85);
+            --metric-bg: #4F46E5;
+            --metric-text: white;
+        }
+
+        /* Dark Mode Override */
+        [data-theme="dark"] {
+            --primary: #818cf8;
+            --secondary: #f8fafc;
+            --accent: #f472b6;
+            --bg-color: #0f172a;
+            --text-main: #f1f5f9;
+            --text-light: #94a3b8;
+            --glass-bg: rgba(30, 41, 59, 0.7);
+            --glass-border: rgba(255, 255, 255, 0.1);
+            --card-bg: rgba(30, 41, 59, 0.6);
+            --nav-bg: rgba(15, 23, 42, 0.85);
+            --metric-bg: #1e293b;
+            --metric-text: #818cf8;
         }
 
         * {
@@ -29,21 +58,20 @@
 
         body {
             font-family: 'Plus Jakarta Sans', sans-serif;
-            background: #fdf2f8; /* Very light pink fallback */
+            background: var(--bg-color);
             color: var(--text-main);
             overflow-x: hidden;
-            /* --- NEW LAVENDER & PINK GRADIENT --- */
-            background-image:
-            /* Lavender (Top Left) */
-            radial-gradient(at 0% 0%, hsla(260, 60%, 92%, 1) 0, transparent 50%),
-            /* Pink (Top Right) */
-            radial-gradient(at 100% 0%, hsla(330, 70%, 92%, 1) 0, transparent 50%),
-            /* Soft Purple (Bottom Center) */
-            radial-gradient(at 50% 100%, hsla(280, 50%, 95%, 1) 0, transparent 50%);
+            transition: background 0.5s ease, color 0.5s ease;
+            /* Lavender & Pink Gradient Background */
+            background-image: radial-gradient(at 0% 0%, hsla(260, 60%, 92%, 0.5) 0, transparent 50%), radial-gradient(at 100% 0%, hsla(330, 70%, 92%, 0.5) 0, transparent 50%), radial-gradient(at 50% 100%, hsla(280, 50%, 95%, 0.5) 0, transparent 50%);
             background-attachment: fixed;
         }
 
-        /* --- Reusable Glass Style --- */
+        [data-theme="dark"] body {
+            background-image: radial-gradient(at 0% 0%, hsla(260, 60%, 15%, 0.4) 0, transparent 50%), radial-gradient(at 100% 0%, hsla(330, 70%, 15%, 0.4) 0, transparent 50%);
+        }
+
+        /* --- Reusable Glass Components --- */
         .glass-panel {
             background: var(--glass-bg);
             backdrop-filter: blur(12px);
@@ -52,6 +80,7 @@
             border-radius: 20px;
             box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.05);
             padding: 2rem;
+            transition: 0.3s;
         }
 
         /* --- Navigation --- */
@@ -60,12 +89,13 @@
             justify-content: space-between;
             align-items: center;
             padding: 1rem 5%;
-            background: rgba(255, 255, 255, 0.85);
+            background: var(--nav-bg);
             backdrop-filter: blur(12px);
             position: sticky;
             top: 0;
             z-index: 1000;
-            border-bottom: 1px solid rgba(0,0,0,0.05);
+            border-bottom: 1px solid var(--glass-border);
+            transition: 0.3s;
         }
 
         .logo {
@@ -78,11 +108,12 @@
         .nav-links {
             display: flex;
             gap: 1.5rem;
+            align-items: center;
         }
 
             .nav-links a {
                 text-decoration: none;
-                color: var(--secondary);
+                color: var(--text-main);
                 font-weight: 600;
                 font-size: 0.9rem;
                 transition: 0.3s;
@@ -91,6 +122,22 @@
                 .nav-links a:hover {
                     color: var(--primary);
                 }
+
+        /* Dark Mode Toggle */
+        .theme-toggle {
+            cursor: pointer;
+            font-size: 1.2rem;
+            color: var(--text-main);
+            background: none;
+            border: none;
+            padding: 0.5rem;
+            transition: 0.3s;
+        }
+
+            .theme-toggle:hover {
+                color: var(--primary);
+                transform: rotate(15deg);
+            }
 
         /* --- Hero Section --- */
         .hero {
@@ -102,7 +149,6 @@
             position: relative;
         }
 
-        /* High Contrast Tag for Light Background */
         .hero-tag {
             display: inline-block;
             padding: 0.6rem 1.2rem;
@@ -132,10 +178,10 @@
             color: var(--text-light);
             margin-bottom: 2.5rem;
             line-height: 1.7;
-            background: rgba(255,255,255,0.5);
+            background: var(--glass-bg);
             padding: 1rem;
             border-radius: 10px;
-            border: 1px solid white;
+            border: 1px solid var(--glass-border);
             max-width: 600px;
         }
 
@@ -161,14 +207,13 @@
             }
 
         .btn-secondary {
-            background: white;
+            background: var(--card-bg);
             color: var(--secondary);
-            border: 2px solid #e2e8f0;
+            border: 2px solid var(--glass-border);
         }
 
             .btn-secondary:hover {
                 border-color: var(--secondary);
-                background: #f8fafc;
             }
 
         .hero-image {
@@ -176,6 +221,7 @@
             height: 400px;
             position: relative;
             z-index: 2;
+            perspective: 1000px;
         }
 
         .hero-img-inner {
@@ -183,33 +229,65 @@
             height: 100%;
             border-radius: 30px;
             overflow: hidden;
-            transform: rotate(3deg);
             border: 8px solid white;
             box-shadow: 20px 20px 60px rgba(0,0,0,0.1);
-            transition: 0.5s;
+            transition: transform 0.1s; /* Fast transition for tilt effect */
+            background: #cbd5e1;
         }
 
-        .hero-image:hover .hero-img-inner {
-            transform: rotate(0deg) scale(1.02);
-        }
+            .hero-img-inner img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
 
-        .hero-img-inner img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-
-        /* --- Stats/Skills Bar --- */
-        .skills-bar {
+        /* --- Metrics Dashboard --- */
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1.5rem;
             width: 90%;
-            margin: -3rem auto 4rem;
-            display: flex;
-            justify-content: space-around;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 2rem;
+            margin: -4rem auto 4rem;
             position: relative;
             z-index: 10;
+        }
+
+        .metric-card {
+            background: var(--metric-bg);
+            color: var(--metric-text);
+            padding: 1.5rem;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(79, 70, 229, 0.2);
+            transition: 0.3s;
+            border: 1px solid var(--glass-border);
+        }
+
+            .metric-card:hover {
+                transform: translateY(-5px);
+            }
+
+        .metric-num {
+            font-size: 2.5rem;
+            font-weight: 800;
+            font-family: 'Outfit', sans-serif;
+            margin-bottom: 0.2rem;
+        }
+
+        .metric-label {
+            font-size: 0.9rem;
+            opacity: 0.9;
+            font-weight: 500;
+        }
+
+        /* --- Skills Bar --- */
+        .skills-bar {
+            width: 90%;
+            margin: 0 auto 4rem;
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 2rem;
         }
 
         .skill-item {
@@ -232,7 +310,7 @@
                 color: var(--text-light);
             }
 
-        /* --- Section Styling --- */
+        /* --- Sections --- */
         section {
             padding: 4rem 8%;
         }
@@ -255,7 +333,7 @@
                 margin: 0 auto;
             }
 
-        /* --- Experience (Timeline) --- */
+        /* --- Experience --- */
         .timeline {
             position: relative;
             max-width: 800px;
@@ -266,7 +344,7 @@
                 content: '';
                 position: absolute;
                 width: 4px;
-                background-color: #e2e8f0;
+                background-color: var(--glass-border);
                 top: 0;
                 bottom: 0;
                 left: 0;
@@ -287,15 +365,15 @@
                 height: 20px;
                 left: -42px;
                 top: 0px;
-                background-color: white;
+                background-color: var(--bg-color);
                 border: 4px solid var(--primary);
                 border-radius: 50%;
                 z-index: 1;
             }
 
         .job-card {
-            background: rgba(255,255,255,0.8);
-            border: 1px solid white;
+            background: var(--card-bg);
+            border: 1px solid var(--glass-border);
             border-radius: 15px;
             padding: 2rem;
             box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
@@ -306,7 +384,7 @@
             justify-content: space-between;
             flex-wrap: wrap;
             margin-bottom: 1rem;
-            border-bottom: 1px solid #f1f5f9;
+            border-bottom: 1px solid var(--glass-border);
             padding-bottom: 1rem;
         }
 
@@ -324,23 +402,19 @@
         .job-date {
             font-size: 0.9rem;
             color: var(--text-light);
-            background: #f1f5f9;
+            background: var(--glass-border);
             padding: 0.2rem 0.8rem;
             border-radius: 20px;
             display: inline-block;
             margin-top: 0.5rem;
         }
 
-        .job-details ul {
-            list-style-type: none;
-        }
-
         .job-details li {
+            color: var(--text-light);
+            margin-bottom: 0.8rem;
             position: relative;
             padding-left: 1.5rem;
-            margin-bottom: 0.8rem;
-            color: var(--text-light);
-            font-size: 0.95rem;
+            list-style: none;
             line-height: 1.6;
         }
 
@@ -352,7 +426,7 @@
                 font-weight: bold;
             }
 
-        /* --- PORTFOLIO SYSTEM --- */
+        /* --- Portfolio --- */
         .toggle-container {
             display: flex;
             justify-content: center;
@@ -360,7 +434,7 @@
         }
 
         .toggle-box {
-            background: #e2e8f0;
+            background: var(--glass-border);
             padding: 5px;
             border-radius: 50px;
             display: flex;
@@ -379,11 +453,10 @@
 
             .toggle-btn.active {
                 color: var(--primary);
-                background: white;
+                background: var(--card-bg);
                 box-shadow: 0 4px 12px rgba(0,0,0,0.1);
             }
 
-        /* 1. ENGINEERING GRID (Large Cards) */
         .eng-grid {
             display: none;
             grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
@@ -395,16 +468,15 @@
                 animation: fadeIn 0.5s ease-in-out;
             }
 
-        /* Changed from DIV to A for Links */
         .project-card {
-            text-decoration: none; /* Remove underline */
-            color: inherit; /* Keep text color */
-            background: white;
+            text-decoration: none;
+            color: inherit;
+            background: var(--card-bg);
             border-radius: 20px;
             overflow: hidden;
             box-shadow: 0 10px 30px rgba(0,0,0,0.05);
             transition: 0.4s;
-            border: 1px solid white;
+            border: 1px solid var(--glass-border);
             display: flex;
             flex-direction: column;
         }
@@ -416,7 +488,6 @@
         .card-thumb {
             height: 200px;
             overflow: hidden;
-            position: relative;
             background: #cbd5e1;
         }
 
@@ -437,6 +508,7 @@
             font-size: 1.2rem;
             font-weight: 700;
             margin-bottom: 0.3rem;
+            color: var(--secondary);
         }
 
         .card-tech {
@@ -454,17 +526,10 @@
             margin-bottom: 1.5rem;
         }
 
-        .card-footer {
-            margin-top: auto;
-            padding-top: 1rem;
-            border-top: 1px solid #f1f5f9;
-        }
-
-        /* 2. DESIGN GRID (Small Tiles / Gallery) */
         .design-grid {
             display: none;
-            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-            gap: 1.5rem;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 1rem;
         }
 
             .design-grid.active {
@@ -472,18 +537,15 @@
                 animation: fadeIn 0.5s ease-in-out;
             }
 
-        /* Changed from DIV to A for Links */
         .design-tile {
-            text-decoration: none; /* Remove underline */
+            text-decoration: none;
             display: block;
-            aspect-ratio: 1 / 1; /* Makes them perfect squares */
-            background: #e2e8f0;
+            aspect-ratio: 1/1;
             border-radius: 15px;
             overflow: hidden;
             position: relative;
             cursor: pointer;
             box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-            transition: 0.3s;
         }
 
             .design-tile img {
@@ -493,14 +555,13 @@
                 transition: 0.5s;
             }
 
-        /* Hover Effect for Design Tiles */
         .tile-overlay {
             position: absolute;
             top: 0;
             left: 0;
             width: 100%;
             height: 100%;
-            background: rgba(15, 23, 42, 0.7); /* Dark overlay */
+            background: rgba(15, 23, 42, 0.8);
             display: flex;
             flex-direction: column;
             justify-content: center;
@@ -520,32 +581,11 @@
         .tile-title {
             color: white;
             font-weight: 700;
-            font-size: 1.1rem;
-            margin-bottom: 0.5rem;
             text-align: center;
-            padding: 0 10px;
+            padding: 1rem;
         }
 
-        .tile-icon {
-            color: var(--accent);
-            font-size: 1.5rem;
-        }
-
-        /* --- Education & Footer --- */
-        .edu-card {
-            text-align: center;
-            padding: 3rem 2rem;
-            background: rgba(255,255,255,0.8);
-            border-radius: 20px;
-            border: 1px solid white;
-        }
-
-        .edu-icon {
-            font-size: 2.5rem;
-            color: var(--primary);
-            margin-bottom: 1.5rem;
-        }
-
+        /* --- Footer --- */
         footer {
             background: var(--secondary);
             color: white;
@@ -565,6 +605,7 @@
             color: white;
             margin: 0 10px;
             transition: 0.3s;
+            text-decoration: none;
         }
 
             .social-btn:hover {
@@ -583,6 +624,7 @@
             }
         }
 
+        /* Mobile Improvements */
         @media (max-width: 768px) {
             .hero {
                 flex-direction: column;
@@ -598,6 +640,13 @@
 
             .nav-links {
                 display: none;
+            }
+            /* Navigation hides on mobile */
+            .metrics-grid {
+                width: 100%;
+                padding: 0 5%;
+                grid-template-columns: 1fr 1fr;
+                margin-top: 2rem;
             }
 
             .timeline::after {
@@ -623,8 +672,12 @@
             <a href="#experience">Experience</a>
             <a href="#projects">Work</a>
             <a href="#achievements">Achievements</a>
+           
+            <button class="theme-toggle" onclick="toggleTheme()" title="Toggle Dark Mode">
+                <i class="fas fa-moon"></i>
+            </button>
         </div>
-        <a href="https://linkedin.com/in/manasa-veena-bollam-91769416a/" target="_blank" class="btn btn-primary" style="padding: 0.5rem 1.2rem; font-size: 0.9rem;">Contact Me</a>
+        <a href="https://linkedin.com/in/manasa-veena-bollam-91769416a/" target="_blank" class="btn btn-secondary" style="display:none; padding: 0.5rem 1rem;">Let's Talk</a>
     </nav>
 
     <section class="hero" id="home">
@@ -638,15 +691,38 @@
             </p>
             <div class="btn-group">
                 <a href="#projects" class="btn btn-primary">View Portfolio</a>
-                <a href="#experience" class="btn btn-secondary">My Experience</a>
+
+                <a href="Manasa Veena Bollam.pdf" download class="btn btn-secondary">
+                    <i class="fas fa-download"></i> Resume
+                </a>
             </div>
         </div>
-        <div class="hero-image" data-aos="zoom-in" data-aos-delay="200">
+
+        <div class="hero-image" data-aos="zoom-in" data-aos-delay="200" id="tilt-hero">
             <div class="hero-img-inner">
                 <img src="assets/Headshot-ManasaVeenaBollam.png" alt="Manasa Veena Bollam">
             </div>
         </div>
     </section>
+
+    <div class="metrics-grid" data-aos="fade-up">
+        <div class="metric-card">
+            <div class="metric-num">5+</div>
+            <div class="metric-label">Years Experience</div>
+        </div>
+        <div class="metric-card">
+            <div class="metric-num">60%</div>
+            <div class="metric-label">Alert Reduction</div>
+        </div>
+        <div class="metric-card">
+            <div class="metric-num">80%</div>
+            <div class="metric-label">Faster Approvals</div>
+        </div>
+        <div class="metric-card">
+            <div class="metric-num">75+</div>
+            <div class="metric-label">Students Mentored</div>
+        </div>
+    </div>
 
     <div class="skills-bar glass-panel" data-aos="fade-up">
         <div class="skill-item">
@@ -696,7 +772,6 @@
                     </div>
                 </div>
             </div>
-
             <div class="timeline-item" data-aos="fade-up">
                 <div class="job-card">
                     <div class="job-header">
@@ -714,7 +789,6 @@
                     </div>
                 </div>
             </div>
-
             <div class="timeline-item" data-aos="fade-up">
                 <div class="job-card">
                     <div class="job-header">
@@ -733,7 +807,6 @@
                     </div>
                 </div>
             </div>
-
             <div class="timeline-item" data-aos="fade-up">
                 <div class="job-card">
                     <div class="job-header">
@@ -745,9 +818,9 @@
                     </div>
                     <div class="job-details">
                         <ul>
-                            <li>Developed SharePoint forms & workflows for automatic handling of scope changes during construction[cite: 64].</li>
+                            <li>Developed SharePoint forms & workflows for automatic handling of scope changes during construction.</li>
                             <li>Automated vendor contract workflows with Power Automate, reducing cycle times by 61%.</li>
-                            <li><b>Award:</b> "Cultural Champion" for innovation and tenacity[cite: 92].</li>
+                            <li><b>Award:</b> "Cultural Champion" for innovation and tenacity.</li>
                         </ul>
                     </div>
                 </div>
@@ -758,68 +831,40 @@
     <section id="achievements">
         <div class="section-header">
             <h2>Recognition & Certifications</h2>
-            <p>Leadership roles, awards, and specialized certifications.</p>
         </div>
-
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem;">
-
             <div class="glass-panel" data-aos="fade-up" style="display: flex; align-items: start; gap: 1rem;">
-                <div style="background: var(--accent); color: white; padding: 12px; border-radius: 12px; font-size: 1.2rem;">
-                    <i class="fas fa-palette"></i>
-                </div>
+                <div style="background: var(--accent); color: white; padding: 12px; border-radius: 12px; min-width: 50px; text-align: center;"><i class="fas fa-palette"></i></div>
                 <div>
-                    <h3 style="font-size: 1.1rem; margin-bottom: 0.2rem;">Graphic Design Honors</h3>
+                    <h3 style="font-size: 1.1rem; color:var(--secondary);">Graphic Design Honors</h3>
                     <p style="font-size: 0.9rem; color: var(--text-light);">University of Colorado Boulder</p>
-                    <p style="font-size: 0.8rem; margin-top: 0.5rem; color: var(--primary);">Certified 2020</p>
                 </div>
             </div>
-
             <div class="glass-panel" data-aos="fade-up" data-aos-delay="100" style="display: flex; align-items: start; gap: 1rem;">
-                <div style="background: var(--primary); color: white; padding: 12px; border-radius: 12px; font-size: 1.2rem;">
-                    <i class="fas fa-users"></i>
-                </div>
+                <div style="background: var(--primary); color: white; padding: 12px; border-radius: 12px; min-width: 50px; text-align: center;"><i class="fas fa-users"></i></div>
                 <div>
-                    <h3 style="font-size: 1.1rem; margin-bottom: 0.2rem;">Vice President</h3>
-                    <p style="font-size: 0.9rem; color: var(--text-light);">Street Cause NGO (Women Empowerment)</p>
-                    <p style="font-size: 0.8rem; margin-top: 0.5rem; color: var(--primary);">Leadership & Community</p>
+                    <h3 style="font-size: 1.1rem; color:var(--secondary);">Vice President</h3>
+                    <p style="font-size: 0.9rem; color: var(--text-light);">Street Cause NGO</p>
                 </div>
             </div>
-
             <div class="glass-panel" data-aos="fade-up" data-aos-delay="200" style="display: flex; align-items: start; gap: 1rem;">
-                <div style="background: var(--secondary); color: white; padding: 12px; border-radius: 12px; font-size: 1.2rem;">
-                    <i class="fas fa-microphone"></i>
-                </div>
+                <div style="background: #eab308; color: white; padding: 12px; border-radius: 12px; min-width: 50px; text-align: center;"><i class="fas fa-trophy"></i></div>
                 <div>
-                    <h3 style="font-size: 1.1rem; margin-bottom: 0.2rem;">Executive Board Member</h3>
-                    <p style="font-size: 0.9rem; color: var(--text-light);">TEDxGNITS</p>
-                    <p style="font-size: 0.8rem; margin-top: 0.5rem; color: var(--primary);">Event & Brand Management</p>
-                </div>
-            </div>
-
-            <div class="glass-panel" data-aos="fade-up" data-aos-delay="300" style="display: flex; align-items: start; gap: 1rem;">
-                <div style="background: #eab308; color: white; padding: 12px; border-radius: 12px; font-size: 1.2rem;">
-                    <i class="fas fa-trophy"></i>
-                </div>
-                <div>
-                    <h3 style="font-size: 1.1rem; margin-bottom: 0.2rem;">Cultural Champion</h3>
+                    <h3 style="font-size: 1.1rem; color:var(--secondary);">Cultural Champion</h3>
                     <p style="font-size: 0.9rem; color: var(--text-light);">Micron Technology</p>
-                    <p style="font-size: 0.8rem; margin-top: 0.5rem; color: var(--primary);">Awarded for Innovation & Tenacity</p>
                 </div>
             </div>
-
         </div>
     </section>
 
-    <section id="projects" style="background: rgba(255,255,255,0.5);">
+    <section id="projects" style="background: var(--glass-bg);">
         <div class="section-header">
             <h2>Selected Works</h2>
-            <p>Engineering projects and creative designs.</p>
-        </div>
-
-        <div class="toggle-container">
-            <div class="toggle-box">
-                <button class="toggle-btn active" onclick="switchTab('engineering', this)">Engineering</button>
-                <button class="toggle-btn" onclick="switchTab('design', this)">Graphic Design</button>
+            <div class="toggle-container" style="margin-top: 1.5rem;">
+                <div class="toggle-box">
+                    <button class="toggle-btn active" onclick="switchTab('engineering', this)">Engineering</button>
+                    <button class="toggle-btn" onclick="switchTab('design', this)">Graphic Design</button>
+                </div>
             </div>
         </div>
 
@@ -832,7 +877,6 @@
                     <p class="card-desc">Architected a GIS application providing real-time hospital routing during floods using interactive polygon updates.</p>
                 </div>
             </a>
-
             <a class="project-card" href="https://app.powerbi.com/groups/me/reports/808c18e7-dc1a-4083-a76e-5a8f0c260382/ReportSection?experience=power-bi" target="_blank" data-aos="fade-up" data-aos-delay="100">
                 <div class="card-thumb"><img src="assets/PowerBi.jpg" alt="Sales Sensei"></div>
                 <div class="card-body">
@@ -841,7 +885,6 @@
                     <p class="card-desc">Designed an ETL dashboard to deliver revenue insights, sales trend analysis, and actionable recommendations.</p>
                 </div>
             </a>
-
             <a class="project-card" href="https://www.figma.com/proto/3YWxRVFXO3EY0d7m8zZl9G/BAC-Stop-App?type=design&node-id=164-1433&t=tYHvBgbY9fJGe2JI-1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=164%3A1430&show-proto-sidebar=1" target="_blank" data-aos="fade-up" data-aos-delay="200">
                 <div class="card-thumb"><img src="assets/BacStop.png" alt="BacStop"></div>
                 <div class="card-body">
@@ -850,7 +893,6 @@
                     <p class="card-desc">Designed a comprehensive health tracking UI with focus on accessibility and user flow.</p>
                 </div>
             </a>
-
         </div>
 
         <div id="design" class="design-grid">
@@ -894,19 +936,17 @@
     </section>
 
     <section id="education">
-        <div class="section-header">
-            <h2>Education</h2>
-        </div>
+        <div class="section-header"><h2>Education</h2></div>
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
-            <div class="edu-card" data-aos="fade-up">
+            <div class="edu-card glass-panel" data-aos="fade-up">
                 <div class="edu-icon"><i class="fas fa-user-graduate"></i></div>
-                <h3 style="margin-bottom:0.5rem;">Master of Science</h3>
+                <h3 style="margin-bottom:0.5rem; color:var(--secondary);">Master of Science</h3>
                 <p style="color:var(--text-light);">Georgia State University</p>
                 <div style="margin-top:0.5rem; font-weight:700; color:var(--primary);">GPA: 3.89/4.00</div>
             </div>
-            <div class="edu-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="edu-card glass-panel" data-aos="fade-up" data-aos-delay="100">
                 <div class="edu-icon"><i class="fas fa-university"></i></div>
-                <h3 style="margin-bottom:0.5rem;">Bachelor of Technology</h3>
+                <h3 style="margin-bottom:0.5rem; color:var(--secondary);">Bachelor of Technology</h3>
                 <p style="color:var(--text-light);">JNTUH University</p>
                 <div style="margin-top:0.5rem; font-weight:700; color:var(--primary);">GPA: 8.51/10.00</div>
                 <div style="font-size: 0.8rem; color: var(--text-light); margin-top: 0.5rem;">Govt. of India Fully-Funded Scholarship</div>
@@ -930,7 +970,7 @@
     <script>
         AOS.init({ duration: 800, once: true, offset: 100 });
 
-        // Typewriter
+        // Typewriter Effect
         const textElement = document.getElementById('typewriter');
         const phrases = ['Software Engineer', 'Full Stack Developer', 'Creative Designer'];
         let phraseIndex = 0, charIndex = 0, isDeleting = false;
@@ -944,24 +984,43 @@
         }
         type();
 
-        // Switch Tabs (Grid vs Gallery)
+        // 14. 3D Tilt Effect Logic (Simple Vanilla JS)
+        const heroImg = document.getElementById('tilt-hero');
+        document.addEventListener('mousemove', (e) => {
+            if (window.innerWidth > 768) { // Only on desktop
+                const x = (window.innerWidth - e.pageX * 2) / 100;
+                const y = (window.innerHeight - e.pageY * 2) / 100;
+                heroImg.style.transform = `translateX(${x}px) translateY(${y}px)`;
+            }
+        });
+
+        // 8. Dark Mode Logic
+        function toggleTheme() {
+            const body = document.body;
+            const currentTheme = body.getAttribute('data-theme');
+            const icon = document.querySelector('.theme-toggle i');
+
+            if (currentTheme === 'dark') {
+                body.removeAttribute('data-theme');
+                icon.classList.remove('fa-sun');
+                icon.classList.add('fa-moon');
+            } else {
+                body.setAttribute('data-theme', 'dark');
+                icon.classList.remove('fa-moon');
+                icon.classList.add('fa-sun');
+            }
+        }
+
+        // Tab Switcher
         function switchTab(tabName, btnElement) {
-            // Hide everything first
             document.getElementById('engineering').style.display = 'none';
             document.getElementById('design').style.display = 'none';
             document.getElementById('engineering').classList.remove('active');
             document.getElementById('design').classList.remove('active');
-
-            // Show target
             const target = document.getElementById(tabName);
-            if (tabName === 'design') {
-                target.style.display = 'grid'; // Masonry grid for design
-            } else {
-                target.style.display = 'grid'; // Regular grid for eng
-            }
+            if (tabName === 'design') target.style.display = 'grid';
+            else target.style.display = 'grid';
             setTimeout(() => target.classList.add('active'), 10);
-
-            // Button states
             document.querySelectorAll('.toggle-btn').forEach(btn => btn.classList.remove('active'));
             btnElement.classList.add('active');
         }
