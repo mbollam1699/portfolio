@@ -3,50 +3,49 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Manasa Veena Bollam | Senior Software Engineer</title>
+    <title>Manasa Veena Bollam | PhD Applicant — Healthcare Informatics & Applied AI</title>
 
-    <meta name="description" content="Portfolio of Manasa Veena Bollam - Senior Software Engineer specializing in Angular, .NET, Python, and UI/UX Design.">
-    <meta property="og:title" content="Manasa Veena Bollam | Developer & Designer">
+    <meta name="description" content="Academic & Research Portfolio of Manasa Veena Bollam: Healthcare Interoperability, Clinical Language Models, Trustworthy AI, and EHR Integration Architectures.">
+    <meta property="og:title" content="Manasa Veena Bollam | PhD Applicant — Healthcare Informatics & Applied AI">
     <meta property="og:image" content="assets/Headshot-ManasaVeenaBollam.png">
 
     <link rel="icon" href="favicon.ico">
 
+    <!-- Fonts & Icons -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 
     <style>
         :root {
-            /* Light Mode (Lavender/Pink Theme) */
-            --primary: #4F46E5; /* Indigo */
-            --secondary: #0F172A; /* Slate */
-            --accent: #db2777; /* Pink */
-            --bg-color: #fdf2f8;
-            --text-main: #1e293b;
-            --text-light: #475569;
-            --glass-bg: rgba(255, 255, 255, 0.6);
-            --glass-border: rgba(255, 255, 255, 0.8);
-            --card-bg: rgba(255, 255, 255, 0.8);
+            /* Academic & Clinical Color Palette */
+            --primary: #2563eb;
+            --primary-dark: #1d4ed8;
+            --secondary: #0f172a;
+            --accent: #0d9488;
+            --bg-color: #fafafa;
+            --card-bg: #ffffff;
+            --text-main: #334155;
+            --text-muted: #64748b;
+            --border-color: #e2e8f0;
             --nav-bg: rgba(255, 255, 255, 0.85);
-            --metric-bg: #4F46E5;
-            --metric-text: white;
+            --badge-bg: #f1f5f9;
+            --badge-text: #334155;
         }
 
-        /* Dark Mode Override */
         [data-theme="dark"] {
-            --primary: #818cf8;
+            --primary: #3b82f6;
+            --primary-dark: #60a5fa;
             --secondary: #f8fafc;
-            --accent: #f472b6;
-            --bg-color: #0f172a;
-            --text-main: #f1f5f9;
-            --text-light: #94a3b8;
-            --glass-bg: rgba(30, 41, 59, 0.7);
-            --glass-border: rgba(255, 255, 255, 0.1);
-            --card-bg: rgba(30, 41, 59, 0.6);
-            --nav-bg: rgba(15, 23, 42, 0.85);
-            --metric-bg: #1e293b;
-            --metric-text: #818cf8;
+            --accent: #2dd4bf;
+            --bg-color: #090d16;
+            --card-bg: #111827;
+            --text-main: #cbd5e1;
+            --text-muted: #94a3b8;
+            --border-color: #1e293b;
+            --nav-bg: rgba(9, 13, 22, 0.85);
+            --badge-bg: #1e293b;
+            --badge-text: #e2e8f0;
         }
 
         * {
@@ -57,944 +56,841 @@
         }
 
         body {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            background: var(--bg-color);
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--bg-color);
             color: var(--text-main);
-            overflow-x: hidden;
-            transition: background 0.5s ease, color 0.5s ease;
-            /* Lavender & Pink Gradient Background */
-            background-image: radial-gradient(at 0% 0%, hsla(260, 60%, 92%, 0.5) 0, transparent 50%), radial-gradient(at 100% 0%, hsla(330, 70%, 92%, 0.5) 0, transparent 50%), radial-gradient(at 50% 100%, hsla(280, 50%, 95%, 0.5) 0, transparent 50%);
-            background-attachment: fixed;
-        }
-
-        [data-theme="dark"] body {
-            background-image: radial-gradient(at 0% 0%, hsla(260, 60%, 15%, 0.4) 0, transparent 50%), radial-gradient(at 100% 0%, hsla(330, 70%, 15%, 0.4) 0, transparent 50%);
-        }
-
-        /* --- Reusable Glass Components --- */
-        .glass-panel {
-            background: var(--glass-bg);
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
-            border: 1px solid var(--glass-border);
-            border-radius: 20px;
-            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.05);
-            padding: 2rem;
-            transition: 0.3s;
-        }
-
-        /* --- Navigation --- */
-        nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 1rem 5%;
-            background: var(--nav-bg);
-            backdrop-filter: blur(12px);
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-            border-bottom: 1px solid var(--glass-border);
-            transition: 0.3s;
-        }
-
-        .logo {
-            font-family: 'Outfit', sans-serif;
-            font-weight: 800;
-            font-size: 1.5rem;
-            color: var(--primary);
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 1.5rem;
-            align-items: center;
-        }
-
-            .nav-links a {
-                text-decoration: none;
-                color: var(--text-main);
-                font-weight: 600;
-                font-size: 0.9rem;
-                transition: 0.3s;
-            }
-
-                .nav-links a:hover {
-                    color: var(--primary);
-                }
-
-        /* Dark Mode Toggle */
-        .theme-toggle {
-            cursor: pointer;
-            font-size: 1.2rem;
-            color: var(--text-main);
-            background: none;
-            border: none;
-            padding: 0.5rem;
-            transition: 0.3s;
-        }
-
-            .theme-toggle:hover {
-                color: var(--primary);
-                transform: rotate(15deg);
-            }
-
-        /* --- Hero Section --- */
-        .hero {
-            min-height: 90vh;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 4rem 8%;
-            position: relative;
-        }
-
-        .hero-tag {
-            display: inline-block;
-            padding: 0.6rem 1.2rem;
-            background: var(--primary);
-            color: white;
-            border-radius: 50px;
-            font-weight: 600;
-            font-size: 0.9rem;
-            margin-bottom: 1.5rem;
-            box-shadow: 0 4px 12px rgba(79, 70, 229, 0.3);
-        }
-
-        h1 {
-            font-family: 'Outfit', sans-serif;
-            font-size: 3.5rem;
-            line-height: 1.1;
-            color: var(--secondary);
-            margin-bottom: 1.5rem;
-        }
-
-        .typewriter {
-            color: var(--accent);
-        }
-
-        .hero-p {
-            font-size: 1.15rem;
-            color: var(--text-light);
-            margin-bottom: 2.5rem;
             line-height: 1.7;
-            background: var(--glass-bg);
-            padding: 1rem;
-            border-radius: 10px;
-            border: 1px solid var(--glass-border);
-            max-width: 600px;
+            font-size: 0.92rem;
+            transition: background 0.3s ease, color 0.3s ease;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4, .logo {
+            color: var(--secondary);
+            letter-spacing: -0.02em;
+        }
+
+        /* --- Global Structural Rules & Spacing --- */
+        .container {
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        section {
+            padding: 5rem 0;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .section-header {
+            margin-bottom: 2rem;
+        }
+
+        .section-header h2 {
+            font-size: 1.75rem;
+            font-weight: 700;
+            margin-bottom: 0.4rem;
+        }
+
+        .section-header p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .academic-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 2.25rem;
+            box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.03);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .academic-card:hover {
+            box-shadow: 0 12px 24px -10px rgba(0, 0, 0, 0.06);
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 0.2rem 0.6rem;
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            border-radius: 6px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            margin-right: 0.4rem;
+            margin-bottom: 0.4rem;
         }
 
         .btn {
-            padding: 1rem 2rem;
-            border-radius: 12px;
+            padding: 0.65rem 1.25rem;
+            border-radius: 8px;
             font-weight: 600;
             text-decoration: none;
-            transition: all 0.3s ease;
             display: inline-flex;
             align-items: center;
-            gap: 8px;
+            gap: 0.5rem;
+            font-size: 0.88rem;
+            transition: all 0.2s ease;
         }
 
         .btn-primary {
             background: var(--primary);
-            color: white;
-            box-shadow: 0 10px 25px -5px rgba(79, 70, 229, 0.4);
+            color: #ffffff;
         }
 
-            .btn-primary:hover {
-                transform: translateY(-3px);
-            }
-
-        .btn-secondary {
-            background: var(--card-bg);
-            color: var(--secondary);
-            border: 2px solid var(--glass-border);
+        .btn-primary:hover {
+            background: var(--primary-dark);
         }
 
-            .btn-secondary:hover {
-                border-color: var(--secondary);
-            }
-
-        .hero-image {
-            width: 400px;
-            height: 400px;
-            position: relative;
-            z-index: 2;
-            perspective: 1000px;
+        .btn-outline {
+            background: transparent;
+            color: var(--text-main);
+            border: 1px solid var(--border-color);
         }
 
-        .hero-img-inner {
+        .btn-outline:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+        }
+
+        /* --- Header & Single-Line Navbar --- */
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: var(--nav-bg);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-color);
+            padding: 0.9rem 0;
+        }
+
+        .nav-wrapper {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.1rem;
+            font-weight: 700;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 1.8rem;
+            align-items: center;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-muted);
+            font-weight: 500;
+            font-size: 0.85rem;
+            white-space: nowrap;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .theme-toggle {
+            background: none;
+            border: none;
+            color: var(--text-muted);
+            font-size: 1rem;
+            cursor: pointer;
+            padding: 0.3rem;
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            padding: 5rem 0 4rem;
+            border-top: none;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 350px;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .hero-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            padding: 0.3rem 0.8rem;
+            background: #eff6ff;
+            color: #1d4ed8;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 0.78rem;
+            margin-bottom: 1.25rem;
+            border: 1px solid #bfdbfe;
+        }
+
+        .hero h1 {
+            font-size: 2.3rem;
+            font-weight: 800;
+            line-height: 1.25;
+            margin-bottom: 1.25rem;
+        }
+
+        .hero-bio {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            margin-bottom: 2rem;
+            line-height: 1.7;
+        }
+
+        .hero-cta {
+            display: flex;
+            gap: 0.8rem;
+            flex-wrap: wrap;
+        }
+
+        /* Enlarged Profile Photo Frame */
+        .hero-img-wrapper {
+            width: 350px;
+            height: 350px;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid var(--border-color);
+            box-shadow: 0 20px 30px -10px rgba(0,0,0,0.07);
+        }
+
+        .hero-img-wrapper img {
             width: 100%;
             height: 100%;
-            border-radius: 30px;
-            overflow: hidden;
-            border: 8px solid white;
-            box-shadow: 20px 20px 60px rgba(0,0,0,0.1);
-            transition: transform 0.1s; /* Fast transition for tilt effect */
-            background: #cbd5e1;
+            object-fit: cover;
         }
 
-            .hero-img-inner img {
-                width: 100%;
-                height: 100%;
-                object-fit: cover;
-            }
+        /* --- Metrics Bar --- */
+        .metrics-section {
+            padding: 0 0 5rem;
+        }
 
-        /* --- Metrics Dashboard --- */
         .metrics-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
             gap: 1.5rem;
-            width: 90%;
-            margin: -4rem auto 4rem;
-            position: relative;
-            z-index: 10;
         }
 
         .metric-card {
-            background: var(--metric-bg);
-            color: var(--metric-text);
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
             padding: 1.5rem;
-            border-radius: 15px;
-            text-align: center;
-            box-shadow: 0 10px 30px rgba(79, 70, 229, 0.2);
-            transition: 0.3s;
-            border: 1px solid var(--glass-border);
+            border-radius: 10px;
         }
 
-            .metric-card:hover {
-                transform: translateY(-5px);
-            }
-
         .metric-num {
-            font-size: 2.5rem;
+            font-size: 1.6rem;
             font-weight: 800;
-            font-family: 'Outfit', sans-serif;
-            margin-bottom: 0.2rem;
+            color: var(--primary);
         }
 
         .metric-label {
-            font-size: 0.9rem;
-            opacity: 0.9;
+            font-size: 0.82rem;
+            color: var(--text-muted);
             font-weight: 500;
+            margin-top: 0.2rem;
         }
 
-        /* --- Skills Bar --- */
-        .skills-bar {
-            width: 90%;
-            margin: 0 auto 4rem;
-            display: flex;
-            justify-content: space-around;
-            flex-wrap: wrap;
+        /* --- Research Agenda --- */
+        .research-questions {
+            margin-top: 1.5rem;
+            display: grid;
+            gap: 1.25rem;
+        }
+
+        .rq-item {
+            padding: 1.25rem;
+            background: var(--bg-color);
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            border-left: 3px solid var(--accent);
+            font-size: 0.9rem;
+        }
+
+        .rq-item strong {
+            color: var(--secondary);
+            display: block;
+            margin-bottom: 0.3rem;
+            font-size: 0.95rem;
+        }
+
+
+        /* --- Experience Section --- */
+        .experience-stack {
+            display: grid;
             gap: 2rem;
         }
 
-        .skill-item {
-            text-align: center;
-        }
-
-            .skill-item i {
-                font-size: 2rem;
-                color: var(--primary);
-                margin-bottom: 0.5rem;
-            }
-
-            .skill-item h4 {
-                font-weight: 700;
-                color: var(--secondary);
-            }
-
-            .skill-item p {
-                font-size: 0.85rem;
-                color: var(--text-light);
-            }
-
-        /* --- Sections --- */
-        section {
-            padding: 4rem 8%;
-        }
-
-        .section-header {
-            text-align: center;
-            margin-bottom: 3rem;
-        }
-
-            .section-header h2 {
-                font-family: 'Outfit', sans-serif;
-                font-size: 2.5rem;
-                color: var(--secondary);
-                margin-bottom: 1rem;
-            }
-
-            .section-header p {
-                color: var(--text-light);
-                max-width: 600px;
-                margin: 0 auto;
-            }
-
-        /* --- Experience --- */
-        .timeline {
-            position: relative;
-            max-width: 800px;
-            margin: 0 auto;
-        }
-
-            .timeline::after {
-                content: '';
-                position: absolute;
-                width: 4px;
-                background-color: var(--glass-border);
-                top: 0;
-                bottom: 0;
-                left: 0;
-                margin-left: -2px;
-                border-radius: 2px;
-            }
-
-        .timeline-item {
-            position: relative;
-            margin-left: 30px;
-            margin-bottom: 3rem;
-        }
-
-            .timeline-item::after {
-                content: '';
-                position: absolute;
-                width: 20px;
-                height: 20px;
-                left: -42px;
-                top: 0px;
-                background-color: var(--bg-color);
-                border: 4px solid var(--primary);
-                border-radius: 50%;
-                z-index: 1;
-            }
-
-        .job-card {
-            background: var(--card-bg);
-            border: 1px solid var(--glass-border);
-            border-radius: 15px;
-            padding: 2rem;
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
-        }
-
-        .job-header {
+        .exp-header {
             display: flex;
             justify-content: space-between;
-            flex-wrap: wrap;
+            align-items: flex-start;
             margin-bottom: 1rem;
-            border-bottom: 1px solid var(--glass-border);
-            padding-bottom: 1rem;
+            flex-wrap: wrap;
         }
 
-        .job-role {
-            font-size: 1.2rem;
+        .exp-role {
+            font-size: 1.1rem;
             font-weight: 700;
             color: var(--secondary);
         }
 
-        .job-company {
+        .exp-org {
             color: var(--primary);
             font-weight: 600;
-        }
-
-        .job-date {
             font-size: 0.9rem;
-            color: var(--text-light);
-            background: var(--glass-border);
-            padding: 0.2rem 0.8rem;
-            border-radius: 20px;
-            display: inline-block;
-            margin-top: 0.5rem;
         }
 
-        .job-details li {
-            color: var(--text-light);
-            margin-bottom: 0.8rem;
+        .exp-date {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            font-weight: 500;
+            background: var(--bg-color);
+            padding: 0.2rem 0.6rem;
+            border-radius: 4px;
+            border: 1px solid var(--border-color);
+        }
+
+        .exp-bullets {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        .exp-bullets li {
             position: relative;
-            padding-left: 1.5rem;
-            list-style: none;
-            line-height: 1.6;
+            padding-left: 1.25rem;
+            margin-bottom: 0.65rem;
+            color: var(--text-muted);
+            font-size: 0.9rem;
         }
 
-            .job-details li::before {
-                content: '▹';
-                position: absolute;
-                left: 0;
-                color: var(--accent);
-                font-weight: bold;
-            }
-
-        /* --- Portfolio --- */
-        .toggle-container {
-            display: flex;
-            justify-content: center;
-            margin-bottom: 3rem;
+        .exp-bullets li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: var(--primary);
+            font-weight: bold;
         }
 
-        .toggle-box {
-            background: var(--glass-border);
-            padding: 5px;
-            border-radius: 50px;
-            display: flex;
-        }
-
-        .toggle-btn {
-            padding: 10px 30px;
-            border: none;
-            background: transparent;
-            cursor: pointer;
-            font-weight: 600;
-            color: var(--text-light);
-            border-radius: 40px;
-            transition: 0.3s;
-        }
-
-            .toggle-btn.active {
-                color: var(--primary);
-                background: var(--card-bg);
-                box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-            }
-
-        .eng-grid {
-            display: none;
+        /* --- Projects Grid with Image Placeholders --- */
+        .projects-grid {
+            display: grid;
             grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
             gap: 2rem;
         }
 
-            .eng-grid.active {
-                display: grid;
-                animation: fadeIn 0.5s ease-in-out;
-            }
-
         .project-card {
-            text-decoration: none;
-            color: inherit;
             background: var(--card-bg);
-            border-radius: 20px;
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
             overflow: hidden;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
-            transition: 0.4s;
-            border: 1px solid var(--glass-border);
             display: flex;
             flex-direction: column;
         }
 
-            .project-card:hover {
-                transform: translateY(-10px);
-            }
-
-        .card-thumb {
-            height: 200px;
+        .project-thumb {
+            width: 100%;
+            height: 180px;
+            background: #f1f5f9;
+            border-bottom: 1px solid var(--border-color);
             overflow: hidden;
-            background: #cbd5e1;
+            position: relative;
         }
 
-            .card-thumb img {
-                width: 100%;
-                height: 100%;
-                object-fit: cover;
-            }
+        .project-thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
 
-        .card-body {
-            padding: 1.5rem;
+        .project-card:hover .project-thumb img {
+            transform: scale(1.03);
+        }
+
+        .project-body {
+            padding: 1.75rem;
             display: flex;
             flex-direction: column;
             flex-grow: 1;
         }
 
-        .card-title {
-            font-size: 1.2rem;
+        .project-title {
+            font-size: 1.1rem;
             font-weight: 700;
-            margin-bottom: 0.3rem;
-            color: var(--secondary);
+            margin-bottom: 0.5rem;
         }
 
-        .card-tech {
-            font-size: 0.8rem;
-            color: var(--accent);
-            font-weight: 700;
-            text-transform: uppercase;
-            margin-bottom: 0.8rem;
-        }
-
-        .card-desc {
-            font-size: 0.9rem;
-            color: var(--text-light);
-            line-height: 1.5;
+        .project-desc {
+            font-size: 0.88rem;
+            color: var(--text-muted);
             margin-bottom: 1.5rem;
+            line-height: 1.6;
         }
 
-        .design-grid {
-            display: none;
-            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-            gap: 1rem;
-        }
-
-            .design-grid.active {
-                display: grid;
-                animation: fadeIn 0.5s ease-in-out;
-            }
-
-        .design-tile {
-            text-decoration: none;
-            display: block;
-            aspect-ratio: 1/1;
-            border-radius: 15px;
-            overflow: hidden;
-            position: relative;
-            cursor: pointer;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-        }
-
-            .design-tile img {
-                width: 100%;
-                height: 100%;
-                object-fit: cover;
-                transition: 0.5s;
-            }
-
-        .tile-overlay {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(15, 23, 42, 0.8);
+        .project-footer {
+            margin-top: auto;
+            padding-top: 1rem;
+            border-top: 1px solid var(--border-color);
             display: flex;
-            flex-direction: column;
-            justify-content: center;
+            justify-content: space-between;
             align-items: center;
-            opacity: 0;
-            transition: 0.3s;
         }
 
-        .design-tile:hover .tile-overlay {
-            opacity: 1;
+        .project-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 600;
+            font-size: 0.85rem;
         }
 
-        .design-tile:hover img {
-            transform: scale(1.1);
+        /* --- HCI Section --- */
+        .hci-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
         }
 
-        .tile-title {
-            color: white;
-            font-weight: 700;
-            text-align: center;
-            padding: 1rem;
+        /* --- Education Grid --- */
+        .edu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
         }
 
         /* --- Footer --- */
         footer {
             background: var(--secondary);
-            color: white;
-            padding: 4rem 5%;
+            color: #94a3b8;
+            padding: 4rem 0;
             text-align: center;
-            margin-top: 4rem;
+            font-size: 0.85rem;
+            border-top: 1px solid var(--border-color);
         }
 
-        .social-btn {
-            width: 45px;
-            height: 45px;
-            border-radius: 50%;
-            background: rgba(255,255,255,0.1);
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            margin: 0 10px;
-            transition: 0.3s;
-            text-decoration: none;
+        footer h3 {
+            color: #ffffff;
+            font-size: 1.2rem;
+            margin-bottom: 0.4rem;
         }
 
-            .social-btn:hover {
-                background: var(--primary);
-            }
-
-        @keyframes fadeIn {
-            from {
-                opacity: 0;
-                transform: translateY(20px);
-            }
-
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        /* Mobile Improvements */
-        @media (max-width: 768px) {
-            .hero {
-                flex-direction: column;
+        /* Responsive Formatting */
+        @media (max-width: 900px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
                 text-align: center;
-                padding-top: 2rem;
             }
-
-            .hero-image {
-                width: 300px;
-                height: 300px;
-                margin: 0 auto 2rem;
+            .hero-img-wrapper {
+                margin: 0 auto;
+                width: 280px;
+                height: 280px;
             }
-
+            .hero-cta {
+                justify-content: center;
+            }
             .nav-links {
-                display: none;
+                display: none; /* Mobile collapse recommended for nav */
             }
-            /* Navigation hides on mobile */
-            .metrics-grid {
-                width: 100%;
-                padding: 0 5%;
-                grid-template-columns: 1fr 1fr;
-                margin-top: 2rem;
-            }
-
-            .timeline::after {
-                left: -10px;
-            }
-
-            .timeline-item {
-                margin-left: 10px;
-            }
-
-                .timeline-item::after {
-                    left: -22px;
-                }
         }
     </style>
 </head>
 <body>
 
+    <!-- Header Navigation (Single Line) -->
     <nav>
-        <div class="logo">MVB.</div>
-        <div class="nav-links">
-            <a href="#home">Home</a>
-            <a href="#experience">Experience</a>
-            <a href="#projects">Work</a>
-            <a href="#achievements">Achievements</a>
-           
-            <button class="theme-toggle" onclick="toggleTheme()" title="Toggle Dark Mode">
-                <i class="fas fa-moon"></i>
-            </button>
+        <div class="container nav-wrapper">
+            <a href="#home" class="logo">Manasa Veena Bollam</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#research">Research</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#hci">HCI</a></li>
+                <li><a href="#education">Education</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" onclick="toggleTheme()" title="Toggle Dark/Light Mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <a href="mailto:mbollam1699@gmail.com" class="btn btn-outline" style="padding:0.4rem 0.8rem; font-size:0.8rem;">Contact</a>
+            </div>
         </div>
-        <a href="https://linkedin.com/in/manasa-veena-bollam-91769416a/" target="_blank" class="btn btn-secondary" style="display:none; padding: 0.5rem 1rem;">Let's Talk</a>
     </nav>
 
+    <!-- Hero Section -->
     <section class="hero" id="home">
-        <div class="hero-content" data-aos="fade-right">
-            <span class="hero-tag">Available for Senior Roles</span>
-            <h1>I am a <br><span class="typewriter" id="typewriter"></span></h1>
-            <p class="hero-p">
-                Bridging the gap between complex engineering and intuitive design.
-                With expertise in <b>Angular, .NET, & Python</b> and a passion for <b>Graphic Design</b>,
-                I build scalable applications that perform flawlessly.
-            </p>
-            <div class="btn-group">
-                <a href="#projects" class="btn btn-primary">View Portfolio</a>
-
-                <a href="Manasa Veena Bollam.pdf" download class="btn btn-secondary">
-                    <i class="fas fa-download"></i> Resume
-                </a>
+        <div class="container hero-grid">
+            <div data-aos="fade-right">
+                <span class="hero-tag"><i class="fas fa-graduation-cap"></i> PhD Applicant — Fall 2027</span>
+                <h1>Healthcare Interoperability &amp; Clinical AI Research</h1>
+                <p class="hero-bio">
+                    I am a Software Engineer with an M.S. in Computer Science from Georgia State University (GPA 3.89) and 5+ years of experience architecting production clinical software. My technical expertise spans SMART on FHIR integrations, EHR authentication, and real-time clinical data pipelines. I am applying to PhD programs in Healthcare Informatics and Applied AI in Health to investigate clinical LLM safety, semantic interoperability, and decision support failure modes.
+                </p>
+                <div class="hero-cta">
+                    <a href="#research" class="btn btn-primary"><i class="fas fa-microscope"></i> Research Direction</a>
+                    <a href="assets/Manasa_Veena_Bollam_CV.pdf" download class="btn btn-outline"><i class="fas fa-file-pdf"></i> Download CV</a>
+                    <a href="https://github.com/mbollam1699" target="_blank" rel="noopener" class="btn btn-outline"><i class="fab fa-github"></i> GitHub</a>
+                    <a href="https://linkedin.com/in/manasa-veena-bollam-91769416a" target="_blank" rel="noopener" class="btn btn-outline"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                </div>
             </div>
-        </div>
-
-        <div class="hero-image" data-aos="zoom-in" data-aos-delay="200" id="tilt-hero">
-            <div class="hero-img-inner">
-                <img src="assets/Headshot-ManasaVeenaBollam.png" alt="Manasa Veena Bollam">
+            <!-- Scaled-Up Profile Image -->
+            <div class="hero-img-wrapper" data-aos="zoom-in">
+                <img src="assets/Headshot-ManasaVeenaBollam.png" alt="Manasa Veena Bollam Headshot">
             </div>
         </div>
     </section>
 
-    <div class="metrics-grid" data-aos="fade-up">
-        <div class="metric-card">
-            <div class="metric-num">5+</div>
-            <div class="metric-label">Years Experience</div>
-        </div>
-        <div class="metric-card">
-            <div class="metric-num">60%</div>
-            <div class="metric-label">Alert Reduction</div>
-        </div>
-        <div class="metric-card">
-            <div class="metric-num">80%</div>
-            <div class="metric-label">Faster Approvals</div>
-        </div>
-        <div class="metric-card">
-            <div class="metric-num">75+</div>
-            <div class="metric-label">Students Mentored</div>
-        </div>
-    </div>
-
-    <div class="skills-bar glass-panel" data-aos="fade-up">
-        <div class="skill-item">
-            <i class="fab fa-angular"></i>
-            <h4>Frontend</h4>
-            <p>Angular, React, Vue</p>
-        </div>
-        <div class="skill-item">
-            <i class="fab fa-microsoft"></i>
-            <h4>Backend</h4>
-            <p>.NET Core, Python</p>
-        </div>
-        <div class="skill-item">
-            <i class="fas fa-database"></i>
-            <h4>Data</h4>
-            <p>SQL, Azure</p>
-        </div>
-        <div class="skill-item">
-            <i class="fas fa-pen-nib"></i>
-            <h4>Design</h4>
-            <p>Figma, Canva</p>
+    <!-- Metrics Section -->
+    <div class="metrics-section">
+        <div class="container metrics-grid" data-aos="fade-up">
+            <div class="metric-card">
+                <div class="metric-num">5+ Years</div>
+                <div class="metric-label">Production Software Engineering</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-num">SMART/FHIR</div>
+                <div class="metric-label">Epic &amp; Cerner EHR Interoperability</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-num">60%</div>
+                <div class="metric-label">Alert Fatigue Reduction in Production</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-num">1.5M/mo</div>
+                <div class="metric-label">High-Volume SQL Log Archival Pipeline</div>
+            </div>
         </div>
     </div>
 
+    <!-- Research Agenda Section -->
+    <section id="research">
+        <div class="container">
+            <div class="section-header">
+                <h2>Research Statement &amp; PhD Direction</h2>
+                <p>Bridging production EHR data architectures with trustworthy, safe clinical AI systems.</p>
+            </div>
+
+            <div class="academic-card" data-aos="fade-up">
+                <h3 style="font-size: 1.2rem; color: var(--primary); margin-bottom: 0.8rem;">Core Research Focus</h3>
+                <p style="font-size: 0.92rem; color: var(--text-muted);">
+                    Deploying artificial intelligence within live clinical environments requires absolute reliability, semantic fidelity, and seamless integration into physician workflows. My experience building EHR integrations at scale has shown me that data quality gaps, mismatched standards (HL7 v2 vs. FHIR R4), and alert fatigue severely undermine clinical decision support. 
+                </p>
+
+                <div class="research-questions">
+                    <div class="rq-item">
+                        <strong>1. Robustness &amp; Safety of Clinical Language Models (LLMs)</strong>
+                        Investigating hallucination boundary conditions, medication conflict detection failure modes, and safety benchmarks when summarizing complex, multi-source patient charts via large language models.
+                    </div>
+                    <div class="rq-item">
+                        <strong>2. Semantic Fidelity in Cross-Standard Data Transformations</strong>
+                        Evaluating edge-case information loss during automated FHIR R4 to legacy HL7 v2 conversions to ensure context preservation across heterogeneous hospital IT architectures.
+                    </div>
+                    <div class="rq-item">
+                        <strong>3. Human-Centered Clinical AI &amp; Alert Fatigue Mitigation</strong>
+                        Designing intelligent filtering and adaptive thresholding algorithms that reduce non-critical clinical notifications without sacrificing diagnostic sensitivity or safety compliance.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Engineering Experience -->
     <section id="experience">
-        <div class="section-header">
-            <h2>Professional Experience</h2>
-            <p>A timeline of my career in Software Engineering.</p>
-        </div>
+        <div class="container">
+            <div class="section-header">
+                <h2>Engineering &amp; Research Experience</h2>
+                <p>Rigorous systems experience supporting real-world clinical and enterprise environments.</p>
+            </div>
 
-        <div class="timeline">
-            <div class="timeline-item" data-aos="fade-up">
-                <div class="job-card">
-                    <div class="job-header">
+            <div class="experience-stack">
+                <div class="academic-card" data-aos="fade-up">
+                    <div class="exp-header">
                         <div>
-                            <div class="job-role">Software Engineer</div>
-                            <div class="job-company">Harris Computer (Ingenious Med)</div>
+                            <div class="exp-role">Software Engineer</div>
+                            <div class="exp-org">Harris Computer — Ingenious Med (Atlanta, GA)</div>
                         </div>
-                        <div class="job-date">May 2024 - Present</div>
+                        <div class="exp-date">May 2024 – Present</div>
                     </div>
-                    <div class="job-details">
-                        <ul>
-                            <li>Enhanced patient safety by developing an Error Analytics Dashboard using Vue.js, .NET MVC.</li>
-                            <li>Reduced non-critical alerts by 60% by implementing advanced alert filters.</li>
-                            <li>Integrated SMART on FHIR APIs with Epic & Cerner for secure data retrieval.</li>
-                        </ul>
+                    <ul class="exp-bullets">
+                        <li><strong>EHR Interoperability &amp; SMART on FHIR:</strong> Primary developer architecting OAuth 2.0 authentication flows across Epic Hyperspace and Cerner EHR systems, including relay-state tracking and session management across SP-initiated, IdP-initiated, and mobile launch patterns.</li>
+                        <li><strong>Clinical Pipeline Translation:</strong> Engineered a FHIR R4 to HL7 v2 ADT pipeline converting Patient, Encounter, and Document resources to maintain interoperability between modern RESTful APIs and legacy health system backends.</li>
+                        <li><strong>Alert Fatigue Reduction:</strong> Architected ChartMed, an error analytics platform using Vue.js, .NET MVC, and SQL Server processing 1,000+ daily EHR integration events. Reduced non-critical clinical alerts by 60% through real-time sync filtering.</li>
+                        <li><strong>High-Throughput Database Optimization:</strong> Designed an automated batch log archival pipeline for a production SQL table receiving 1.5M+ records monthly, maintaining system throughput and zero downtime.</li>
+                        <li><strong>Enterprise Authentication &amp; Cost Reduction:</strong> Refactored SSO infrastructure with custom context tokens, structured logging, and an end-to-end testing harness; researched component migration saving ~$7,000 in annual licensing costs.</li>
+                        <li><strong>Agile Team Leadership:</strong> Served as Scrum Master for a 7+ engineer cross-functional team, guiding sprint planning, code reviews, and CI/CD releases via Azure DevOps.</li>
+                    </ul>
+                </div>
+
+                <div class="academic-card" data-aos="fade-up">
+                    <div class="exp-header">
+                        <div>
+                            <div class="exp-role">Graduate Assistant (Research &amp; Teaching)</div>
+                            <div class="exp-org">Georgia State University (Atlanta, GA)</div>
+                        </div>
+                        <div class="exp-date">Jan 2023 – May 2024</div>
                     </div>
+                    <ul class="exp-bullets">
+                        <li><strong>NLP Conversational Framework:</strong> Designed an NLP chatbot architecture (Wit.ai, Python, Selenium) across 15+ simulated chatrooms to analyze behavioral risk dynamics and persona responses for faculty research.</li>
+                        <li><strong>Pedagogical Instruction &amp; Mentorship:</strong> Instructed and mentored 75+ undergraduate students across Computer Architecture and Web Development courses, leading lab sessions and technical debugging office hours.</li>
+                    </ul>
+                </div>
+
+                <div class="academic-card" data-aos="fade-up">
+                    <div class="exp-header">
+                        <div>
+                            <div class="exp-role">Software Engineer II / Software Engineer</div>
+                            <div class="exp-org">Micron Technology (Hyderabad, India)</div>
+                        </div>
+                        <div class="exp-date">Jul 2020 – Jan 2023</div>
+                    </div>
+                    <ul class="exp-bullets">
+                        <li><strong>System Re-Architecture:</strong> Led complete full-stack migration of a mission-critical desktop app to Angular and ASP.NET Core with Entity Framework, reducing application load times by 15% globally.</li>
+                        <li><strong>Data Pipeline Optimization:</strong> Applied SOLID principles to refactor tool-management data pipelines, realizing a 40% efficiency gain and 3x throughput improvement across global manufacturing sites.</li>
+                        <li><strong>Process Automation:</strong> Automated enterprise contract and approval workflows using Power Automate, cutting cycle times by 61% and accelerating project approvals by 80%.</li>
+                    </ul>
                 </div>
             </div>
-            <div class="timeline-item" data-aos="fade-up">
-                <div class="job-card">
-                    <div class="job-header">
-                        <div>
-                            <div class="job-role">Graduate Assistant</div>
-                            <div class="job-company">Georgia State University</div>
-                        </div>
-                        <div class="job-date">Jan 2023 - May 2024</div>
+        </div>
+    </section>
+
+    <!-- Research Projects with Visual Thumbnails -->
+    <section id="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2>Research Artifacts &amp; Technical Prototypes</h2>
+                <p>Open-source tools, clinical AI evaluation benchmarks, and geospatial systems.</p>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card" data-aos="fade-up">
+                    <div class="project-thumb">
+                        <img src="assets/FHIR_HL7_Converter.png" alt="FHIR to HL7 Converter Screenshot" onerror="this.src='https://via.placeholder.com/600x350/f1f5f9/475569?text=FHIR+v2+Architecture+Diagram';">
                     </div>
-                    <div class="job-details">
-                        <ul>
-                            <li>Designed an NLP-based chatbot framework (Wit.ai, Python) to analyze behavioral cues.</li>
-                            <li>Mentored 75+ students in Computer Architecture & Web Design.</li>
-                        </ul>
+                    <div class="project-body">
+                        <div style="margin-bottom:0.5rem;">
+                            <span class="badge">EHR Interoperability</span>
+                            <span class="badge">.NET 10 / React</span>
+                        </div>
+                        <h3 class="project-title">FHIR to HL7 v2 Converter Workbench</h3>
+                        <p class="project-desc">
+                            A comprehensive full-stack translation engine converting FHIR R4 resources into HL7 v2.5.1 messages (ADT, ORU, ORM). Features detailed field-by-field trace logging and unmapped field reporting.
+                        </p>
+                        <div class="project-footer">
+                            <a href="https://github.com/mbollam1699/FHIR_HL7Converter_Tool" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> Repository &rarr;</a>
+                        </div>
                     </div>
                 </div>
-            </div>
-            <div class="timeline-item" data-aos="fade-up">
-                <div class="job-card">
-                    <div class="job-header">
-                        <div>
-                            <div class="job-role">Software Engineer II</div>
-                            <div class="job-company">Micron Technology</div>
-                        </div>
-                        <div class="job-date">Jun 2022 - Jan 2023</div>
+
+                <!-- Project 2 -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-thumb">
+                        <img src="assets/ChartPrep.png" alt="ChartPrep Clinical Summarizer Screenshot" onerror="this.src='https://via.placeholder.com/600x350/f1f5f9/475569?text=Clinical+LLM+Pipeline+UI';">
                     </div>
-                    <div class="job-details">
-                        <ul>
-                            <li>Decreased app load times by 15% by migrating a mission-critical app to Angular and ASP.NET Core.</li>
-                            <li>Produced UI/UX branding for internal systems and official logos.</li>
-                            <li><b>Award:</b> "Top Notch Team Work" for excellent collaboration.</li>
-                        </ul>
+                    <div class="project-body">
+                        <div style="margin-bottom:0.5rem;">
+                            <span class="badge">Clinical AI Safety</span>
+                            <span class="badge">LLM / Azure</span>
+                        </div>
+                        <h3 class="project-title">ChartPrep: FHIR Clinical Summarizer</h3>
+                        <p class="project-desc">
+                            Serverless pipeline ingesting patient data from FHIR R4 endpoints (HAPI FHIR) and leveraging Claude API to generate safety-flagged clinical summaries for medication conflict evaluation.
+                        </p>
+                        <div class="project-footer">
+                            <a href="https://github.com/mbollam1699/chartprep-fhir-summarizer" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> Repository &rarr;</a>
+                        </div>
                     </div>
                 </div>
-            </div>
-            <div class="timeline-item" data-aos="fade-up">
-                <div class="job-card">
-                    <div class="job-header">
-                        <div>
-                            <div class="job-role">Software Engineer</div>
-                            <div class="job-company">Micron Technology</div>
-                        </div>
-                        <div class="job-date">Jul 2020 - Jun 2022</div>
+
+                <!-- Project 3 -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-thumb">
+                        <img src="assets/FloodZone.png" alt="Flood Zone Map Screenshot" onerror="this.src='https://via.placeholder.com/600x350/f1f5f9/475569?text=PostGIS+Map+Visualization';">
                     </div>
-                    <div class="job-details">
-                        <ul>
-                            <li>Developed SharePoint forms & workflows for automatic handling of scope changes during construction.</li>
-                            <li>Automated vendor contract workflows with Power Automate, reducing cycle times by 61%.</li>
-                            <li><b>Award:</b> "Cultural Champion" for innovation and tenacity.</li>
-                        </ul>
+                    <div class="project-body">
+                        <div style="margin-bottom:0.5rem;">
+                            <span class="badge">Geospatial Informatics</span>
+                            <span class="badge">PostGIS</span>
+                        </div>
+                        <h3 class="project-title">Flood Zone Hospital Access Finder</h3>
+                        <p class="project-desc">
+                            Geospatial routing system calculating hospital accessibility and emergency rerouting under flood conditions. Includes full PostGIS spatial ETL and dynamic polygon risk calculations.
+                        </p>
+                        <div class="project-footer">
+                            <a href="https://github.com/mbollam1699/FloodZoneHospitalFinder" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> Repository &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: Miro Tool -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="project-thumb">
+                        <img src="assets/Miro_Ado_Toolkit.png" alt="Miro Sync Integration Security Tool Screenshot" onerror="this.src='https://via.placeholder.com/600x350/f1f5f9/475569?text=Miro+Sync+Security+UI';">
+                    </div>
+                    <div class="project-body">
+                        <div style="margin-bottom:0.5rem;">
+                            <span class="badge">EHR Integration Security</span>
+                            <span class="badge">PHI Masking / Security</span>
+                        </div>
+                        <h3 class="project-title">Miro Sync Security &amp; Masking Documentation</h3>
+                        <p class="project-desc">
+                            Authored field-masking security architecture and automated workflow specifications for integration synchronization. Enforces strict HIPAA/PHI field suppression across user access groups.
+                        </p>
+                       <div class="project-footer">
+            <span class="project-link" style="color: var(--text-muted); font-weight: 500;"><i class="fas fa-lock"></i> Internal Enterprise Tool</span>
+        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="fade-up" data-aos-delay="400">
+    <div class="project-thumb">
+        <img src="assets/SSOTestHarness.png" alt="SSO Test Harness Screenshot" onerror="this.src='https://via.placeholder.com/600x350/f1f5f9/475569?text=SSO+Test+Harness+UI';">
+    </div>
+    <div class="project-body">
+        <div style="margin-bottom:0.5rem;">
+            <span class="badge">EHR Integration</span>
+            <span class="badge">OAuth 2.0 / SSO</span>
+        </div>
+        <h3 class="project-title">EHR SSO Testing Harness &amp; Validation Suite</h3>
+        <p class="project-desc">
+            Architected an end-to-end testing harness to simulate and validate multi-pattern OAuth 2.0 / SAML single sign-on flows across Epic Hyperspace and Cerner environments, streamlining launch state tracking and structured log verification.
+        </p>
+        <div class="project-footer">
+            <span class="project-link" style="color: var(--text-muted); font-weight: 500;"><i class="fas fa-lock"></i> Internal Enterprise Tool</span>
+        </div>
+    </div>
+</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Human Factors & HCI Section -->
+    <section id="hci">
+        <div class="container">
+            <div class="section-header">
+                <h2>Human-Computer Interaction (HCI) &amp; Human Factors</h2>
+                <p>Designing intuitive, cognitive-load-aware interfaces for complex clinical and enterprise systems.</p>
+            </div>
+
+            <div class="hci-grid">
+                <div class="project-card" data-aos="fade-up">
+                    <div class="project-thumb">
+                        <img src="assets/BacStop.png" alt="BAC Stop UX Mockup" onerror="this.src='https://via.placeholder.com/600x350/f1f5f9/475569?text=BAC+Stop+Figma+UI';">
+                    </div>
+                    <div class="project-body">
+                        <div style="margin-bottom:0.5rem;">
+                            <span class="badge">Clinical HCI Prototype</span>
+                        </div>
+                        <h3 class="project-title">BAC Stop: Alcohol &amp; Safety Monitoring UX</h3>
+                        <p class="project-desc">
+                            Designed multi-persona user flows for blood alcohol monitoring, reaction-time cognitive testing, and emergency intervention triggers adhering to strict HCI usability guidelines.
+                        </p>
+                        <div class="project-footer">
+                            <a href="https://www.figma.com/proto/3YWxRVFXO3EY0d7m8zZl9G/BAC-Stop-App" target="_blank" rel="noopener" class="project-link"><i class="fab fa-figma"></i> View Figma Prototype &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+
+            <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+    <div class="project-thumb">
+        <img src="assets/WindyCity.png" alt="Windy City Photography Live Website" onerror="this.src='https://via.placeholder.com/600x350/f1f5f9/475569?text=Windy+City+Photography+UI';">
+    </div>
+    <div class="project-body">
+        <div style="margin-bottom:0.5rem;">
+            <span class="badge">Production Web App</span>
+            <span class="badge">HCI &amp; UX Design</span>
+        </div>
+        <h3 class="project-title">Windy City: Wedding Photography Platform</h3>
+        <p class="project-desc">
+            Designed and deployed a live, client-facing web application for a professional wedding photography business, featuring interactive gallery portfolios, responsive visual styling, and seamless booking inquiry workflows.
+        </p>
+        <div class="project-footer">
+            <a href="https://www.windycityfilm.com/" target="_blank" rel="noopener" class="project-link"><i class="fas fa-external-link-alt"></i> Visit Live Site &rarr;</a>
+        </div>
+    </div>
+</div>
+
+                <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-thumb">
+                        <img src="assets/FCPS.png" alt="Graphic Design Assets" onerror="this.src='https://via.placeholder.com/600x350/f1f5f9/475569?text=Visual+Design+Portfolio';">
+                    </div>
+                    <div class="project-body">
+                        <div style="margin-bottom:0.5rem;">
+                            <span class="badge">Enterprise UX &amp; Visual Design</span>
+                        </div>
+                        <h3 class="project-title">Micron FCPS Systems Redesign &amp; Branding</h3>
+                        <p class="project-desc">
+                            Led front-end interface redesign for internal semiconductor capacity tracking systems and created official visual design assets (awarded Coursera Honors in Graphic Design).
+                        </p>
+                        <div class="project-footer">
+            <span class="project-link" style="color: var(--text-muted); font-weight: 500;"><i class="fas fa-lock"></i> Internal Enterprise Tool</span>
+        </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <section id="achievements">
-        <div class="section-header">
-            <h2>Recognition & Certifications</h2>
-        </div>
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem;">
-            <div class="glass-panel" data-aos="fade-up" style="display: flex; align-items: start; gap: 1rem;">
-                <div style="background: var(--accent); color: white; padding: 12px; border-radius: 12px; min-width: 50px; text-align: center;"><i class="fas fa-palette"></i></div>
-                <div>
-                    <h3 style="font-size: 1.1rem; color:var(--secondary);">Graphic Design Honors</h3>
-                    <p style="font-size: 0.9rem; color: var(--text-light);">University of Colorado Boulder</p>
-                </div>
-            </div>
-            <div class="glass-panel" data-aos="fade-up" data-aos-delay="100" style="display: flex; align-items: start; gap: 1rem;">
-                <div style="background: var(--primary); color: white; padding: 12px; border-radius: 12px; min-width: 50px; text-align: center;"><i class="fas fa-users"></i></div>
-                <div>
-                    <h3 style="font-size: 1.1rem; color:var(--secondary);">Vice President</h3>
-                    <p style="font-size: 0.9rem; color: var(--text-light);">Street Cause NGO</p>
-                </div>
-            </div>
-            <div class="glass-panel" data-aos="fade-up" data-aos-delay="200" style="display: flex; align-items: start; gap: 1rem;">
-                <div style="background: #eab308; color: white; padding: 12px; border-radius: 12px; min-width: 50px; text-align: center;"><i class="fas fa-trophy"></i></div>
-                <div>
-                    <h3 style="font-size: 1.1rem; color:var(--secondary);">Cultural Champion</h3>
-                    <p style="font-size: 0.9rem; color: var(--text-light);">Micron Technology</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="projects" style="background: var(--glass-bg);">
-        <div class="section-header">
-            <h2>Selected Works</h2>
-            <div class="toggle-container" style="margin-top: 1.5rem;">
-                <div class="toggle-box">
-                    <button class="toggle-btn active" onclick="switchTab('engineering', this)">Engineering</button>
-                    <button class="toggle-btn" onclick="switchTab('design', this)">Graphic Design</button>
-                </div>
-            </div>
-        </div>
-
-        <div id="engineering" class="eng-grid active">
-            <a class="project-card" href="https://github.com/mbollam1699/FloodZoneHospitalFinder" target="_blank" data-aos="fade-up">
-                <div class="card-thumb"><img src="assets/FloodZone.png" alt="Flood Finder"></div>
-                <div class="card-body">
-                    <h3 class="card-title">Flood Zone Hospital Finder</h3>
-                    <div class="card-tech">Flask • Leaflet.js • PostgreSQL</div>
-                    <p class="card-desc">Architected a GIS application providing real-time hospital routing during floods using interactive polygon updates.</p>
-                </div>
-            </a>
-            <a class="project-card" href="https://app.powerbi.com/groups/me/reports/808c18e7-dc1a-4083-a76e-5a8f0c260382/ReportSection?experience=power-bi" target="_blank" data-aos="fade-up" data-aos-delay="100">
-                <div class="card-thumb"><img src="assets/PowerBi.jpg" alt="Sales Sensei"></div>
-                <div class="card-body">
-                    <h3 class="card-title">Sales Sensei Dashboard</h3>
-                    <div class="card-tech">Power BI • MySQL • ETL</div>
-                    <p class="card-desc">Designed an ETL dashboard to deliver revenue insights, sales trend analysis, and actionable recommendations.</p>
-                </div>
-            </a>
-            <a class="project-card" href="https://www.figma.com/proto/3YWxRVFXO3EY0d7m8zZl9G/BAC-Stop-App?type=design&node-id=164-1433&t=tYHvBgbY9fJGe2JI-1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=164%3A1430&show-proto-sidebar=1" target="_blank" data-aos="fade-up" data-aos-delay="200">
-                <div class="card-thumb"><img src="assets/BacStop.png" alt="BacStop"></div>
-                <div class="card-body">
-                    <h3 class="card-title">BacStop</h3>
-                    <div class="card-tech">Figma • UI/UX • ETL</div>
-                    <p class="card-desc">Designed a comprehensive health tracking UI with focus on accessibility and user flow.</p>
-                </div>
-            </a>
-        </div>
-
-        <div id="design" class="design-grid">
-            <a class="design-tile" href="https://www.canva.com/design/DAEZGmVPtiw/rbbTDHnjAk4pErfur9QI8w/edit" target="_blank" data-aos="zoom-in">
-                <img src="assets/ThankYouMicron.png" alt="Micron Logo">
-                <div class="tile-overlay"><div class="tile-title">Micron Campaign</div></div>
-            </a>
-            <a class="design-tile" href="https://www.canva.com/design/DAESnQa0Yuc/BO8clmkGx377cVTxTqzPAA/edit" target="_blank" data-aos="zoom-in" data-aos-delay="50">
-                <img src="assets/LoveIsInAir.png" alt="Event Flyer">
-                <div class="tile-overlay"><div class="tile-title">Event Flyer</div></div>
-            </a>
-            <a class="design-tile" href="https://www.canva.com/design/DAEjsROfOpA/sHuQkpuzUIA1QwhDDuJ3RQ/edit" target="_blank" data-aos="zoom-in" data-aos-delay="100">
-                <img src="assets/EventPoster.png" alt="Flyer">
-                <div class="tile-overlay"><div class="tile-title">Event Poster</div></div>
-            </a>
-            <a class="design-tile" href="https://www.canva.com/design/DAFWfr-AAdk/NdHA2WCpDbIn_3zgYFOfNw/edit" target="_blank" data-aos="zoom-in" data-aos-delay="150">
-                <img src="assets/Anniversary.png" alt="Canva">
-                <div class="tile-overlay"><div class="tile-title">Canva Art</div></div>
-            </a>
-            <a class="design-tile" href="https://www.canva.com/design/DAGJ70aDOkk/uBJHgkR5qWlwzeug-7-4Zw/edit" target="_blank" data-aos="zoom-in" data-aos-delay="200">
-                <img src="assets/ThankMicronBlue.png" alt="Wireframe">
-                <div class="tile-overlay"><div class="tile-title">Micron Campaign</div></div>
-            </a>
-            <a class="design-tile" href="https://www.canva.com/design/DAFNDGwpEhQ/CftfrHAy8s0KIjCT7QbejQ/edit" target="_blank" data-aos="zoom-in" data-aos-delay="250">
-                <img src="assets/Certificate.png" alt="Logo">
-                <div class="tile-overlay"><div class="tile-title">Certificate Design</div></div>
-            </a>
-            <a class="design-tile" href="https://www.canva.com/design/DAEsmeLsZs0/VsJfzvc5995VZO48ANNuBw/edit" target="_blank" data-aos="zoom-in" data-aos-delay="300">
-                <img src="assets/PitchAnIdea.png" alt="Insta">
-                <div class="tile-overlay"><div class="tile-title">Social Media</div></div>
-            </a>
-            <a class="design-tile" href="https://www.canva.com/design/DAEXIgw9eR0/if9w09KSmzZwqYsXSHTR6Q/edit" target="_blank" data-aos="zoom-in" data-aos-delay="350">
-                <img src="assets/FCPS.png" alt="Typography">
-                <div class="tile-overlay"><div class="tile-title">Typography</div></div>
-            </a>
-            <a class="design-tile" href="https://www.canva.com/design/DAEUaINg0Gg/FDmxp49v-VJ5zjVaBeoTZg/edit" target="_blank" data-aos="zoom-in" data-aos-delay="400">
-                <img src="assets/Republic.png" alt="Poster">
-                <div class="tile-overlay"><div class="tile-title">Social Campaign</div></div>
-            </a>
-        </div>
-    </section>
-
+    <!-- Education -->
     <section id="education">
-        <div class="section-header"><h2>Education</h2></div>
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
-            <div class="edu-card glass-panel" data-aos="fade-up">
-                <div class="edu-icon"><i class="fas fa-user-graduate"></i></div>
-                <h3 style="margin-bottom:0.5rem; color:var(--secondary);">Master of Science</h3>
-                <p style="color:var(--text-light);">Georgia State University</p>
-                <div style="margin-top:0.5rem; font-weight:700; color:var(--primary);">GPA: 3.89/4.00</div>
+        <div class="container">
+            <div class="section-header">
+                <h2>Education &amp; Academic Credentials</h2>
+                <p>Formal academic training in computer science, machine learning, and algorithms.</p>
             </div>
-            <div class="edu-card glass-panel" data-aos="fade-up" data-aos-delay="100">
-                <div class="edu-icon"><i class="fas fa-university"></i></div>
-                <h3 style="margin-bottom:0.5rem; color:var(--secondary);">Bachelor of Technology</h3>
-                <p style="color:var(--text-light);">JNTUH University</p>
-                <div style="margin-top:0.5rem; font-weight:700; color:var(--primary);">GPA: 8.51/10.00</div>
-                <div style="font-size: 0.8rem; color: var(--text-light); margin-top: 0.5rem;">Govt. of India Fully-Funded Scholarship</div>
+
+            <div class="edu-grid">
+                <div class="academic-card" data-aos="fade-up">
+                    <h3 style="font-size: 1.15rem; color: var(--secondary);">Master of Science in Computer Science</h3>
+                    <p style="color: var(--primary); font-weight: 600; font-size: 0.9rem; margin-top: 0.2rem;">Georgia State University (Atlanta, GA)</p>
+                    <p style="font-size: 0.85rem; color: var(--text-muted); margin: 0.5rem 0 1rem;">Graduated: May 2024 · <strong>GPA: 3.89 / 4.00</strong></p>
+                    <p style="font-size: 0.88rem; color: var(--text-muted);">
+                        <strong>Graduate Coursework:</strong> Machine Learning, Deep Learning, Database Systems, Human-Computer Interaction, Algorithms, Web Design &amp; Development.
+                    </p>
+                </div>
+
+                <div class="academic-card" data-aos="fade-up" data-aos-delay="100">
+                    <h3 style="font-size: 1.15rem; color: var(--secondary);">Bachelor of Technology in CS &amp; Engineering</h3>
+                    <p style="color: var(--primary); font-weight: 600; font-size: 0.9rem; margin-top: 0.2rem;">JNTU Hyderabad (India)</p>
+                    <p style="font-size: 0.85rem; color: var(--text-muted); margin: 0.5rem 0 1rem;">Graduated: September 2020 · <strong>GPA: 8.51 / 10.00</strong></p>
+                    <p style="font-size: 0.88rem; color: var(--text-muted);">
+                        <strong>Core Foundations:</strong> Object-Oriented Programming, Data Structures &amp; Algorithms, Computer Networks, Operating Systems, Software Engineering.
+                    </p>
+                </div>
             </div>
         </div>
     </section>
 
+    <!-- Footer -->
     <footer id="contact">
-        <div class="footer-content">
+        <div class="container">
             <h3>Manasa Veena Bollam</h3>
-            <p>Software Engineer & Designer</p>
-            <div style="margin-top: 1.5rem;">
-                <a href="https://linkedin.com/in/manasa-veena-bollam-91769416a/" target="_blank" class="social-btn"><i class="fab fa-linkedin-in"></i></a>
-                <a href="mailto:mbollam1699@gmail.com" class="social-btn"><i class="fas fa-envelope"></i></a>
-            </div>
-            <p style="opacity: 0.6; font-size: 0.8rem; margin-top: 2rem;">&copy; 2026 Manasa Veena Bollam.</p>
+            <p style="margin-bottom: 1.5rem;">Atlanta, GA · mbollam1699@gmail.com</p>
+            <p style="opacity: 0.6;">&copy; 2026 Manasa Veena Bollam.</p>
         </div>
     </footer>
 
+    <!-- Scripts -->
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>
-        AOS.init({ duration: 800, once: true, offset: 100 });
+        AOS.init({ duration: 500, once: true });
 
-        // Typewriter Effect
-        const textElement = document.getElementById('typewriter');
-        const phrases = ['Software Engineer', 'Full Stack Developer', 'Creative Designer'];
-        let phraseIndex = 0, charIndex = 0, isDeleting = false;
-        function type() {
-            const current = phrases[phraseIndex];
-            if (isDeleting) { textElement.textContent = current.substring(0, charIndex - 1); charIndex--; }
-            else { textElement.textContent = current.substring(0, charIndex + 1); charIndex++; }
-            if (!isDeleting && charIndex === current.length) { setTimeout(() => isDeleting = true, 2000); }
-            else if (isDeleting && charIndex === 0) { isDeleting = false; phraseIndex = (phraseIndex + 1) % phrases.length; }
-            setTimeout(type, isDeleting ? 50 : 100);
-        }
-        type();
-
-        // 14. 3D Tilt Effect Logic (Simple Vanilla JS)
-        const heroImg = document.getElementById('tilt-hero');
-        document.addEventListener('mousemove', (e) => {
-            if (window.innerWidth > 768) { // Only on desktop
-                const x = (window.innerWidth - e.pageX * 2) / 100;
-                const y = (window.innerHeight - e.pageY * 2) / 100;
-                heroImg.style.transform = `translateX(${x}px) translateY(${y}px)`;
-            }
-        });
-
-        // 8. Dark Mode Logic
         function toggleTheme() {
             const body = document.body;
             const currentTheme = body.getAttribute('data-theme');
@@ -1009,20 +905,6 @@
                 icon.classList.remove('fa-moon');
                 icon.classList.add('fa-sun');
             }
-        }
-
-        // Tab Switcher
-        function switchTab(tabName, btnElement) {
-            document.getElementById('engineering').style.display = 'none';
-            document.getElementById('design').style.display = 'none';
-            document.getElementById('engineering').classList.remove('active');
-            document.getElementById('design').classList.remove('active');
-            const target = document.getElementById(tabName);
-            if (tabName === 'design') target.style.display = 'grid';
-            else target.style.display = 'grid';
-            setTimeout(() => target.classList.add('active'), 10);
-            document.querySelectorAll('.toggle-btn').forEach(btn => btn.classList.remove('active'));
-            btnElement.classList.add('active');
         }
     </script>
 </body>
